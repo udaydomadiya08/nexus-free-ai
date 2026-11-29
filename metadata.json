@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "Every Model. One Workspace. Zero API Costs. Persistent multi-provider free AI inference gateway, intelligent fallback router, and agentic coding workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
